@@ -22,44 +22,40 @@
 # Three-Axis Vulnerability Diagnostic
 
 ## Product
-<!-- Name the product you're diagnosing. Real product at your company — not a hypothetical. -->
-
-**Product:**
-**Your Role:**
-
----
+Electric Vehicle (EV) Remarketing
 
 ## Scores
 
-### Contextual Moat — __/5
+### Contextual Moat — _4_/5
 *Workflow depth × switching cost. Would users leave in a weekend if a competitor showed up?*
 
 **Score rationale:**
+Part of large UK Bank that operates in complex, highly specialised vehicle re-marketing environment.  An AI solution can draw upon in-house vehicle lifecycle information across 3 internal brands.  Existing commercial intelligence which includes residual value models and pricing strategies.
 
 **Named attacker (from partner challenge):**
+Cox Automotive UK
 
----
-
-### Data Advantage — __/5
+### Data Advantage — _3/5
 *Proprietary signal that compounds with usage. What do you see that OpenAI doesn't?*
 
 **Score rationale:**
 
+Currently have valuable proprietary data through existing financing, leasing and existing re-marketing activities.  But there is vulnerability as the data is not yet fully compounded as data feedback loops are not fully established. 
+
 **Named attacker (from partner challenge):**
+Autotrader UK
 
----
-
-### Platform Exposure — __/5
+### Platform Exposure — 3/5
 *Encroachment risk × pivot speed. If Apple/Google/OpenAI ships your hero feature native — then what?*
 
 **Score rationale:**
+A competitor could develop a similar recommendation engine, but replicating the Banks existing internal data, contractual relationships, operational integrations and decision-making processes would be more difficult.
 
 **Named attacker (from partner challenge):**
-
----
+Autotrader UK
 
 ## Top Vulnerability
-<!-- One line: what's the single biggest strategic risk? -->
+The top vulnerability would come from the AI agent which could be easily replicated.
 
 ## Confidence Level
-<!-- H / M / L — how confident are you in this bet after the diagnostic? -->
+Medium to High, as the defensible advantage would come from the strong proprietary vehicle intelligence, commercial decision-making and the existing operational eco-system.
