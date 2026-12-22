@@ -49,21 +49,33 @@ Weakest loop: Network Loop (1/5)
 
 ### 1. Platform Encroachment
 **Attacker:**
+Google Cloud/Gemini. 
 **Vector:**
+ There current automotive offering includes AI agents, vehicle data integration and enterprise orchestration.
 **Time-to-threat:**
+6-12 mnths
 **% of value at risk:**
+30% Medium risk.  Google could commoditise the underlying AI capabilities relatively quickly, but would struggle to replicate current in-house remarketing intelligence.
 
 ### 2. Vertical Competitor
 **Attacker:**
+Motorway UK
 **Vector:**
+In October 2026 Motorway launched Oto, an AI powered dealer stock assistant.  Its reported that 30% of its network of more than 8000 dealers are already using this product. 
 **Time-to-threat:**
+Already emerging
 **% of value at risk:**
+High threat.  Motorway is already building the dealer preference and network learning loops that my current AI proposition lacks. However Motorway can develop stronger intelligence about who wants to buy and what users will pay, whereas my products advantage is different in that from a banking perspective the vehicles economics can be understood through the finance and leasing lifecycle.
 
 ### 3. Adjacent Expansion
 **Attacker:**
+Cox Automotive UK
 **Vector:**
+Already operates across vehicle valuations, auctions, dealer services and remarketing. In January 2026 they announced further AI powered capabilities to connect wholesale workflows. It would be relatively easy for them to expand into AI-powered disposal recommendations.
 **Time-to-threat:**
+Already emerging
 **% of value at risk:**
+High threat. Cox Automotives advantage is not necessarily due to AI superiority but the combination of transaction data, distribution and established workflows.
 
 ---
 
