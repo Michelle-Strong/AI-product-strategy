@@ -51,7 +51,7 @@ Weakest loop: Network Loop (1/5)
 **Attacker:**
 Google Cloud/Gemini. 
 **Vector:**
- There current automotive offering includes AI agents, vehicle data integration and enterprise orchestration.
+ Their current automotive offering includes AI agents, vehicle data integration and enterprise orchestration.
 **Time-to-threat:**
 6-12 mnths
 **% of value at risk:**
