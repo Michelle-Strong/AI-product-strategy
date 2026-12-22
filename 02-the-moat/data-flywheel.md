@@ -32,6 +32,19 @@
 **Weakest Loop:**
 **Fix for weakest loop:**
 
+Data Flywheel Scorer, Module 2
+
+SCORES
+- Corrections Loop: 2/5
+- Preferences Loop: 2/5
+- Domain Context Loop: 3/5
+- Network Loop: 1/5
+
+Total: 8/20
+
+Readout: No flywheel. Data goes in and gets thrown away.
+
+Weakest loop: Network Loop (1/5)
 ---
 
 ## Encroachment Threat Assessment
